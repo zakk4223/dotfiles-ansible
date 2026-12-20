@@ -5,10 +5,12 @@
   become: yes
 
 - name: Install ZSH pure prompt
-  ansible.builtin.package: 
-    name: "zsh-pure-prompt"
+  kewlfft.aur.aur: 
+    name:
+      - zsh-pure-prompt 
     state: present
   become: yes
+  become_user: aur_builder
 
 - name: Install fzf
   ansible.builtin.package: 
