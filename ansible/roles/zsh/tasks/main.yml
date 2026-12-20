@@ -4,6 +4,12 @@
     state: present
   become: yes
 
+- name: Install ZSH pure prompt
+  ansible.builtin.package: 
+    name: "zsh-pure-prompt"
+    state: present
+  become: yes
+
 - name: Install fzf
   ansible.builtin.package: 
     name: "fzf"
