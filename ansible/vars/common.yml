@@ -62,11 +62,8 @@ common_roles:
   - opentofu
   - romtools
   - mister
-  - flatseal
   - github-cli
-  - hyprland
   - gitconfig
-  - zellij
   - tmux
   - zoxide
 

@@ -1,0 +1,3 @@
+host_roles:
+  - k8dev
+  - tailscale
